@@ -1,0 +1,25 @@
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; padding:28px 16px; display:grid; place-items:center; font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif; color:#eaf2ff; background:radial-gradient(circle at 15% 15%,#1d4560 0,transparent 32%),radial-gradient(circle at 90% 85%,#342e5a 0,transparent 35%),#0c1422; }
+.page { width:min(520px,100%); }
+.back-link { display:inline-block; margin:0 0 18px 2px; color:#8cdece; text-decoration:none; font-size:.9rem; }
+.back-link:hover { text-decoration:underline; }
+.calculator-card { padding:30px; border:1px solid #2a3d56; border-radius:20px; background:#111e30ed; box-shadow:0 24px 80px #0005; }
+.eyebrow { color:#75d6c3; font-size:.72rem; text-transform:uppercase; font-weight:800; letter-spacing:.16em; }
+h1 { margin:11px 0 7px; font-size:clamp(2rem,7vw,2.7rem); letter-spacing:-.05em; }
+.subtitle { margin:0 0 27px; color:#a8b8cc; line-height:1.5; }
+.inputs { display:grid; gap:9px; }
+label { color:#c5d2e3; font-size:.88rem; font-weight:650; }
+input { width:100%; padding:13px 14px; border:1px solid #344962; border-radius:9px; background:#0b1524; color:#f2f6ff; font:inherit; outline:none; }
+input:focus { border-color:#6bd4c3; box-shadow:0 0 0 3px #6bd4c322; }
+.inputs label:not(:first-child) { margin-top:9px; }
+.operations { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:22px 0; }
+.operations button { display:flex; justify-content:space-between; align-items:center; padding:13px 15px; border:1px solid #35526d; border-radius:9px; color:#eaf2ff; background:#1b3048; font:inherit; font-weight:650; cursor:pointer; transition:background .18s,border-color .18s,transform .18s; }
+.operations button span { color:#80e2d0; font-size:1.3rem; }
+.operations button:hover { background:#274661; border-color:#70cbbb; transform:translateY(-1px); }
+.result-box { padding:16px; border:1px solid #2a665e; border-radius:10px; background:#102d31; }
+.result-box > span { display:block; margin-bottom:8px; color:#7fdcca; font-size:.69rem; font-weight:800; letter-spacing:.15em; }
+output { color:#f1fff9; font-size:1.08rem; overflow-wrap:anywhere; }
+.clear-button { width:100%; margin-top:13px; padding:11px; border:0; border-radius:8px; color:#b9c7d9; background:transparent; font:inherit; cursor:pointer; }
+.clear-button:hover { color:white; background:#20344c; }
+footer { margin:20px 0 0; color:#8294aa; text-align:center; font-size:.8rem; }
+@media(max-width:420px){.calculator-card{padding:22px}.operations{grid-template-columns:1fr}}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin:0; padding:32px 16px; font-family:Arial, sans-serif; color:#1b2938; background:#eef3f8; }
+    main { width:min(760px,100%); margin:auto; }
+    .panel { padding:26px; background:#fff; border:1px solid #dbe4ee; border-radius:14px; box-shadow:0 12px 35px #1c355012; }
+    h1 { margin:0 0 8px; color:#15395b; }
+    .intro { margin:0 0 24px; color:#627386; line-height:1.5; }
+    form { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .field { display:flex; flex-direction:column; gap:7px; }
+    .wide { grid-column:1/-1; }
+    label, legend { font-weight:650; font-size:.93rem; }
+    input, select { width:100%; padding:11px 12px; border:1px solid #cbd6e2; border-radius:8px; font:inherit; background:#fff; }
+    input:focus, select:focus { outline:3px solid #2d8bd522; border-color:#287fbd; }
+    fieldset { grid-column:1/-1; border:1px solid #dbe4ee; border-radius:8px; padding:12px 14px; }
+    .choices { display:flex; gap:22px; flex-wrap:wrap; margin-top:10px; }
+    .choices label { display:flex; align-items:center; gap:7px; font-weight:400; }
+    .choices input { width:auto; }
+    button { grid-column:1/-1; padding:12px 18px; background:#174d78; color:white; border:0; border-radius:8px; font:inherit; font-weight:700; cursor:pointer; }
+    button:hover { background:#0f3b60; }
+    h2 { margin:30px 0 12px; color:#15395b; font-size:1.2rem; }
+    table { width:100%; border-collapse:collapse; background:#fff; }
+    th, td { border:1px solid #d7e0e9; text-align:left; padding:11px; }
+    th { background:#e7f0f8; color:#15395b; }
+    caption { text-align:left; padding-bottom:9px; color:#627386; }
+    @media(max-width:560px){ form{grid-template-columns:1fr}.wide,fieldset,button{grid-column:1}.panel{padding:20px} }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <h1>Student Registration</h1>
+      <p class="intro">Enter the details below to complete the sample student registration form.</p>
+      <form action="#" method="get">
+        <div class="field">
+          <label for="full-name">Full name</label>
+          <input type="text" id="full-name" name="fullName" placeholder="Enter your name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter phone number" autocomplete="tel" pattern="[0-9]{10}" title="Enter a 10-digit phone number" required>
+        </div>
+        <div class="field">
+          <label for="dob">Date of birth</label>
+          <input type="date" id="dob" name="dateOfBirth" required>
+        </div>
+        <fieldset>
+          <legend>Gender</legend>
+          <div class="choices">
+            <label><input type="radio" name="gender" value="Female" required> Female</label>
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+          </div>
+        </fieldset>
+        <div class="field wide">
+          <label for="course">Select course</label>
+          <select id="course" name="course" required>
+            <option value="" selected disabled>Choose a course</option>
+            <option value="B.Tech CSE">B.Tech – Computer Science and Engineering</option>
+            <option value="B.Tech CSE AI ML">B.Tech – CSE (AI &amp; ML)</option>
+            <option value="BCA">Bachelor of Computer Applications (BCA)</option>
+          </select>
+        </div>
+        <button type="submit">Submit Registration</button>
+      </form>
+
+      <h2>Sample Student Records</h2>
+      <table>
+        <caption>Example data for demonstrating an HTML table.</caption>
+        <thead><tr><th scope="col">Student Name</th><th scope="col">Roll Number</th><th scope="col">Course</th></tr></thead>
+        <tbody>
+          <tr><td>Aarav Sharma</td><td>R001</td><td>B.Tech CSE</td></tr>
+          <tr><td>Diya Verma</td><td>R002</td><td>BCA</td></tr>
+          <tr><td>Kabir Singh</td><td>R003</td><td>B.Tech CSE (AI &amp; ML)</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

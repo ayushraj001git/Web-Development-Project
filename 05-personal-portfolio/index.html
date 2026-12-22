@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Ayush Raj, B.Tech Computer Science and Engineering student.">
+  <title>Ayush Raj | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home" aria-label="Ayush Raj home">AR<span>.</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> B.Tech CSE · First Year</p>
+          <h1>Hi, I'm <span>Ayush Raj.</span><br>Learning by building.</h1>
+          <p class="lead">I am a Computer Science and Engineering student at Rungta International Skills University. I am learning web development and building a strong foundation through practical work and small projects.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#contact">Get in touch</a>
+          </div>
+          <p class="hero-note">Currently exploring HTML, CSS and JavaScript.</p>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-backdrop"></div>
+          <img src="../assets/ayush-raj.webp" alt="Portrait of Ayush Raj">
+          <div class="photo-caption"><span>AYUSH RAJ</span><small>Computer Science Student</small></div>
+        </div>
+      </div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div class="section-title"><p class="eyebrow">01 / About me</p><h2>A curious learner, taking it one step at a time.</h2></div>
+        <div class="section-copy"><p>I am a first-year B.Tech student interested in technology and software development. I believe the best way to learn is to understand the basics and apply them by making things that work.</p><p>This portfolio is part of my web development practical work. It brings together my introduction, education, current skills and the projects I have built while learning.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / Education</p><h2>My learning journey</h2></div>
+        <article class="education-card"><div class="education-mark">RI</div><div><p class="card-kicker">Undergraduate · First Year</p><h3>B.Tech – Computer Science and Engineering</h3><p class="institution">Rungta International Skills University</p><p class="muted">Building a foundation in computing, programming and problem-solving.</p></div><span class="current-tag">Currently studying</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">03 / Skills</p><h2>What I'm learning</h2><p class="section-subtitle">These are the technologies I am practising as I build my web development foundation.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="skill-symbol">&lt;/&gt;</span><h3>HTML</h3><p>Structuring content with semantic elements, forms, lists and tables.</p><span class="level">Beginner</span></article>
+          <article class="skill-card"><span class="skill-symbol">#</span><h3>CSS</h3><p>Styling pages with layouts, spacing, responsive design and hover states.</p><span class="level">Beginner</span></article>
+          <article class="skill-card"><span class="skill-symbol">JS</span><h3>JavaScript</h3><p>Using variables, conditions, functions and events to add interaction.</p><span class="level">Beginner</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / Projects</p><h2>Practical work</h2><p class="section-subtitle">A few small projects from my web development learning journey.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-top project-top-one"><span>01</span><span>HTML</span></div><div class="project-content"><h3>Student Registration Form</h3><p>A form that uses input fields, radio buttons, a dropdown and a student information table.</p><span class="project-type">Web Development Practical</span></div></article>
+          <article class="project-card"><div class="project-top project-top-two"><span>02</span><span>HTML · CSS</span></div><div class="project-content"><h3>College Webpage</h3><p>A simple college-themed webpage with a navigation menu, course cards and hover effects.</p><span class="project-type">Web Development Practical</span></div></article>
+          <article class="project-card"><div class="project-top project-top-three"><span>03</span><span>JavaScript</span></div><div class="project-content"><h3>Simple Calculator</h3><p>A calculator that performs addition, subtraction, multiplication and division.</p><span class="project-type">Web Development Practical</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">05 / Contact</p>
+        <h2>Let's connect.</h2>
+        <p class="contact-copy">You can find my learning projects and code on GitHub.</p>
+        <a class="button button-primary" href="https://github.com/ayushraj001git" target="_blank" rel="noopener noreferrer">Visit my GitHub <span aria-hidden="true">↗</span></a>
+        <button class="hello-button" id="hello-button" type="button">Say hello</button>
+        <p class="hello-message" id="hello-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-row"><span>© <span id="year">2026</span> Ayush Raj</span><span>Designed and built with HTML, CSS &amp; JavaScript.</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
